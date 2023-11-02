@@ -2,6 +2,8 @@ import requests
 import os
 import uuid  # Import the UUID module
 
+import utils.transport
+import utils.session
 # Kong base URL (replace with your Kong configuration)
 KONG_BASE_URL = "http://localhost:8001"
 
